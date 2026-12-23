@@ -1,0 +1,8 @@
+build/
+deps/
+*.apk
+*.keystore
+local.env
+sdk-token
+tts-config.json
+.DS_Store
