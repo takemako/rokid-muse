@@ -4,6 +4,11 @@
 
 PC や AIUI ランチャーに依存せず、グラスのホーム画面アイコンから直接起動でき、**64×64 ドット絵キャラアニメーション・日本語字幕・外部 TTS（さくらのクラウド AppRun / edge-tts 等）による日本語音声読み上げ** まで 1 本の APK で完結します。
 
+<p align="center">
+  <img src="docs/rokid-muse-ar-launcher.jpg" width="45%" alt="Rokid Glasses ホームランチャーのMuseアイコン" />
+  <img src="docs/rokid-muse-ar-chat.jpg" width="45%" alt="Rokid Glasses 上で動作するMuseのAR表示" />
+</p>
+
 ![RokidMuse Architecture](docs/architecture.png)
 
 ## 主な特徴
